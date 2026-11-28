@@ -162,6 +162,7 @@ class LengthWindow(Adw.ApplicationWindow):
         """
         surface = win.get_surface()
         surface.connect("enter-monitor", self._on_enter_monitor)
+        self.orientation_control.on_map(surface)
 
     @Gtk.Template.Callback()
     def on_close(self, *args) -> None:
@@ -228,12 +229,8 @@ class LengthWindow(Adw.ApplicationWindow):
             v = self.settings.get_boolean("direction-left-to-right")
             self.settings.set_boolean("direction-left-to-right", not v)
             self.drawing_area.queue_draw()
-        #
-        # You cannot programmatically rotate the window with Gtk 4. See
-        # https://discourse.gnome.org/t/programmatically-set-window-size/31339/6
-        #
-        # elif key_val == Gdk.KEY_r:
-        #     self.orientation_control.rotate()
+        elif key_val == Gdk.KEY_r:
+            self.orientation_control.rotate()
 
         if unit_changed:
             id = UnitMng.array()[unit_index]["id"]

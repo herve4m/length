@@ -4,6 +4,16 @@ Length Release Notes
 
 .. contents:: Topics
 
+v0.13.0
+=======
+
+Minor Changes
+-------------
+
+- Now you can rotate the ruler with the R keyboard shortcut [`#44`_].
+
+.. _#44: https://github.com/herve4m/length/issues/44
+
 v0.12.0
 =======
 
