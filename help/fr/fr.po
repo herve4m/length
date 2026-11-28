@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"POT-Creation-Date: 2025-09-20 17:22+0200\n"
+"POT-Creation-Date: 2026-11-28 14:15+0100\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
@@ -83,6 +83,8 @@ msgid ""
 "external ref='figures/always-on-top.png' "
 "md5='b4952aa1693a4c67b60f565d391b4d1c'"
 msgstr ""
+"référence externe='figures/always-on-top.png' "
+"md5='b4952aa1693a4c67b60f565d391b4d1c'"
 
 #. (itstool) path: media/p
 #: ../help/C/adjusting.page:47 ../help/C/transparency.page:55
@@ -112,6 +114,7 @@ msgctxt "_"
 msgid ""
 "external ref='figures/calibrating.png' md5='3426808090b9ac263ae69ccc008bfd7c'"
 msgstr ""
+"référence externe='figures/calibrating.png' md5='3426808090b9ac263ae69ccc008bfd7c'"
 
 #. (itstool) path: media/p
 #: ../help/C/calibrating.page:31
@@ -302,7 +305,7 @@ msgstr "Changer la police de caractères"
 #: ../help/C/fonts.page:30
 msgctxt "_"
 msgid "external ref='figures/fonts.png' md5='e10e77095a05f3f2e8114a04e64c33ee'"
-msgstr ""
+msgstr "référence externe='figures/fonts.png' md5='e10e77095a05f3f2e8114a04e64c33ee'"
 
 #. (itstool) path: media/p
 #: ../help/C/fonts.page:31
@@ -372,7 +375,7 @@ msgstr ""
 #. (itstool) path: page/title
 #: ../help/C/index.page:32
 msgid "<_:media-1/> Length"
-msgstr ""
+msgstr "<_:media-1/> Length"
 
 #. (itstool) path: page/p
 #: ../help/C/index.page:37
@@ -442,9 +445,8 @@ msgid ""
 "You can activate several layers for using several tools at the same time. "
 "For example, the marking and grid layers are enabled by default."
 msgstr ""
-"Vous pouvez activer plusieurs outils à la fois. "
-"Les couches des inscriptions et de la grille sont toutes les deux "
-"activées par défaut."
+"Vous pouvez activer plusieurs outils à la fois. Les couches des inscriptions "
+"et de la grille sont toutes les deux activées par défaut."
 
 #. (itstool) path: page/p
 #: ../help/C/layers.page:61
@@ -458,14 +460,13 @@ msgid ""
 "style=\"group\">Layers</gui> section, use the checkboxes to enable or "
 "disable the layers."
 msgstr ""
-"Activez ou désactivez les outils dans la page <gui style=\"tab\">Général</gui>, "
-"dans la section <gui style=\"group\">Outils</gui>."
+"Activez ou désactivez les outils dans la page <gui style=\"tab\">Général</"
+"gui>, dans la section <gui style=\"group\">Outils</gui>."
 
 #. (itstool) path: page/p
 #: ../help/C/layers.page:78
 msgid "Alternatively, use the keyboard shortcuts:"
-msgstr ""
-"Vous pouvez aussi utiliser les racourcis clavier :"
+msgstr "Vous pouvez aussi utiliser les racourcis clavier :"
 
 #. (itstool) path: item/p
 #: ../help/C/layers.page:80
@@ -507,6 +508,7 @@ msgctxt "_"
 msgid ""
 "external ref='figures/offset.png' md5='288eedbbb659e9e9b489d3952c74b881'"
 msgstr ""
+"référence externe='figures/offset.png' md5='288eedbbb659e9e9b489d3952c74b881'"
 
 #. (itstool) path: media/p
 #: ../help/C/offset.page:31
@@ -569,11 +571,12 @@ msgstr ""
 #. (itstool) path: page/p
 #: ../help/C/rotating.page:47
 msgid ""
-"You can also change the orientation of the ruler by dragging its corners or "
-"by clicking the mouse middle button."
+"You can also change the orientation of the ruler by dragging its corners, by "
+"clicking the mouse middle button, or by pressing <key>R</key>."
 msgstr ""
-"Vous pouvez aussi changer l’orientation de la règle en tirant sur ses coins "
-"ou en cliquant le bouton du milieu de la souris."
+"Vous pouvez aussi changer l’orientation de la règle en tirant sur ses "
+"coins, en cliquant le bouton du milieu de la souris, ou en appuyant "
+"sur <key>R</key>."
 
 #. (itstool) path: page/title
 #: ../help/C/scale.page:28
@@ -588,7 +591,7 @@ msgstr "Changer l’échelle des unités de la règle"
 #: ../help/C/scale.page:30
 msgctxt "_"
 msgid "external ref='figures/scale.png' md5='22f7cd10d8d5eefaf5643acfc9210bbf'"
-msgstr ""
+msgstr "référence externe='figures/scale.png' md5='22f7cd10d8d5eefaf5643acfc9210bbf'"
 
 #. (itstool) path: media/p
 #: ../help/C/scale.page:31
@@ -629,6 +632,7 @@ msgctxt "_"
 msgid ""
 "external ref='figures/tracking.png' md5='8b52fffea40918b68117aa58d12e9048'"
 msgstr ""
+"référence externe='figures/tracking.png' md5='8b52fffea40918b68117aa58d12e9048'"
 
 #. (itstool) path: media/p
 #: ../help/C/tracking.page:31
@@ -688,6 +692,8 @@ msgid ""
 "external ref='figures/transparency.png' "
 "md5='cb5ac8fe605f9084d4cc99cc77987a3e'"
 msgstr ""
+"référence externe='figures/transparency.png' "
+"md5='cb5ac8fe605f9084d4cc99cc77987a3e'"
 
 #. (itstool) path: media/p
 #: ../help/C/transparency.page:31
@@ -745,7 +751,7 @@ msgstr "Choisir une unité"
 #: ../help/C/units.page:31
 msgctxt "_"
 msgid "external ref='figures/units.png' md5='6da6944cf19c5fd55115fb0b952bdd97'"
-msgstr ""
+msgstr "référence externe='figures/units.png' md5='6da6944cf19c5fd55115fb0b952bdd97'"
 
 #. (itstool) path: media/p
 #: ../help/C/units.page:32
