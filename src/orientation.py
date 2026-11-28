@@ -20,7 +20,7 @@
 
 import logging
 
-from gi.repository import Gtk
+from gi.repository import Gdk, Gtk
 
 logger = logging.getLogger(__name__)
 
@@ -44,18 +44,53 @@ class OrientationControl(Gtk.Box):
         self.v_toggle.set_active(w <= h)
         self._set_class(w, h)
 
-    def rotate(self, w: int = 0, h: int = 0) -> None:
-        if w == 0 or h == 0:
-            w, h = self.application_window.get_default_size()
+    def on_map(self, surface) -> None:
+        """Hook into the toplevel surface layout negotiation.
 
-        # You cannot programmatically rotate the window with Gtk 4.
-        # As a messy workaround, maximizing, unmaximizing, and
-        # presenting the window does the trick. See
-        # https://discourse.gnome.org/t/programmatically-set-window-size/31339/6
-        self.application_window.set_default_size(h, w)
-        self.application_window.maximize()
-        self.application_window.unmaximize()
-        self.application_window.present()
+        Must be called after the window is mapped (the Gdk.Surface exists).
+        """
+        self._forced_size = None
+        surface.connect_after("compute-size", self._on_compute_size)
+
+    def _on_compute_size(self, toplevel, size) -> None:
+        """Override the surface size computed by Gtk.Window.
+
+        Gtk 4 provides no API to resize a visible window (once the user has
+        resized it, Gtk.Window.set_default_size() has no effect). However,
+        the size of a floating toplevel is negotiated through the
+        Gdk.Toplevel::compute-size signal, which is emitted when the layout
+        is requested. Connecting after the Gtk.Window handler lets us replace
+        the size that Gtk computed with the rotated one.
+        """
+        if self._forced_size:
+            size.set_size(*self._forced_size)
+            self._forced_size = None
+
+    def rotate(self) -> None:
+        """Swap the width and the height of the window."""
+        win = self.application_window
+        surface = win.get_surface()
+        if surface is None:
+            return
+
+        # Do not fight the compositor when it imposes the window size.
+        state = surface.get_state()
+        if state & (
+            Gdk.ToplevelState.MAXIMIZED
+            | Gdk.ToplevelState.FULLSCREEN
+            | Gdk.ToplevelState.TILED
+        ):
+            logger.debug(f"Cannot rotate the window in state {state}")
+            return
+
+        w, h = win.get_default_size()
+        win.set_default_size(h, w)
+
+        # The surface size includes the client-side decoration shadow, which
+        # is symmetrical, so swapping the dimensions preserves the content
+        # size.
+        self._forced_size = (surface.get_height(), surface.get_width())
+        surface.request_layout()
         self._set_class(h, w)
 
         if (
@@ -85,7 +120,7 @@ class OrientationControl(Gtk.Box):
         if toggle.get_active():
             if w < h:
                 logger.debug(f"Going from vertical to horizontal w={w} h={h}")
-                self.rotate(w, h)
+                self.rotate()
         elif w > h:
             logger.debug(f"Going from horizontal to vertical w={w} h={h}")
-            self.rotate(w, h)
+            self.rotate()
