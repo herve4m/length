@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: length\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-13 17:16+0100\n"
+"POT-Creation-Date: 2026-11-28 13:36+0100\n"
 "PO-Revision-Date: 2025-07-05 20:02+0300\n"
 "Last-Translator: freeducks-debug <applesause454@gmail.com>\n"
 "Language-Team: \n"
@@ -294,72 +294,77 @@ msgctxt "shortcut window"
 msgid "Left-to-right/Right-to-left"
 msgstr "Ориентация слева направо или справа налево"
 
-#: data/ui/help-overlay.ui:99
+#: data/ui/help-overlay.ui:96
+msgctxt "shortcut window"
+msgid "Rotate"
+msgstr ""
+
+#: data/ui/help-overlay.ui:105
 msgctxt "shortcut window"
 msgid "Opacity"
 msgstr "Прозрачность"
 
-#: data/ui/help-overlay.ui:102
+#: data/ui/help-overlay.ui:108
 msgctxt "shortcut window"
 msgid "Increase Opacity"
 msgstr "Увеличить прозрачность"
 
-#: data/ui/help-overlay.ui:108
+#: data/ui/help-overlay.ui:114
 msgctxt "shortcut window"
 msgid "Decrease Opacity"
 msgstr "Уменьшить прозрачность"
 
-#: data/ui/help-overlay.ui:117
+#: data/ui/help-overlay.ui:123
 msgctxt "shortcut window"
 msgid "Pointer Tracking"
 msgstr "Отслеживание курсора"
 
-#: data/ui/help-overlay.ui:120
+#: data/ui/help-overlay.ui:126
 msgctxt "shortcut window"
 msgid "Activate/Deactivate"
 msgstr "Включить/выключить"
 
-#: data/ui/help-overlay.ui:126
+#: data/ui/help-overlay.ui:132
 msgctxt "shortcut window"
 msgid "Lock/Unlock Position"
 msgstr "Заблокировать/разблокировать позицию"
 
-#: data/ui/help-overlay.ui:135
+#: data/ui/help-overlay.ui:141
 msgctxt "shortcut window"
 msgid "Units"
 msgstr "Единицы измерения"
 
-#: data/ui/help-overlay.ui:138
+#: data/ui/help-overlay.ui:144
 msgctxt "shortcut window"
 msgid "Pixels"
 msgstr "Пиксели"
 
-#: data/ui/help-overlay.ui:144
+#: data/ui/help-overlay.ui:150
 msgctxt "shortcut window"
 msgid "Centimeters"
 msgstr "Сантиметры"
 
-#: data/ui/help-overlay.ui:150
+#: data/ui/help-overlay.ui:156
 msgctxt "shortcut window"
 msgid "Inches"
 msgstr "Дюймы"
 
-#: data/ui/help-overlay.ui:156
+#: data/ui/help-overlay.ui:162
 msgctxt "shortcut window"
 msgid "Picas"
 msgstr "Пики (пайки)"
 
-#: data/ui/help-overlay.ui:162
+#: data/ui/help-overlay.ui:168
 msgctxt "shortcut window"
 msgid "Points"
 msgstr "Точки"
 
-#: data/ui/help-overlay.ui:168
+#: data/ui/help-overlay.ui:174
 msgctxt "shortcut window"
 msgid "Percentages"
 msgstr "Проценты"
 
-#: data/ui/help-overlay.ui:174
+#: data/ui/help-overlay.ui:180
 msgctxt "shortcut window"
 msgid "Relative Percentages"
 msgstr "Относительные проценты"
@@ -514,7 +519,7 @@ msgstr "Хорошо"
 
 #. Translators: Replace "translator-credits" with your name/username,
 #. and optionally an email or URL.
-#: src/main.py:153
+#: src/main.py:188
 msgid "translator-credits"
 msgstr "freeducks-debug"
 
